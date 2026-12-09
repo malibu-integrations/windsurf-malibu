@@ -1,0 +1,13 @@
+{
+  "name": "@malibu-ai/windsurf",
+  "version": "0.1.0",
+  "description": "Windsurf MCP and custom endpoint setup for Malibu for Malibu",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "homepage": "https://malibu.tech/console/keys/?ref=ghwindsurf",
+  "repository": "https://github.com/malibu-integrations/windsurf-malibu"
+}
